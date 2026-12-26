@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e6cd5c2dcd54a7d9b0fd01810bc7a215347bca781372fe03a24ad3801058b12a",
-      "source": {
-        "revision": "c27a110544943d4fb0c981f789f0d51bfe1d0727",
-        "path": "README.md",
-        "sha256": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e",
-        "authors": [
-          "Jacek Szymkowiak"
-        ],
-        "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, line ten, least prime translate in the three dimensional example.",
-        "prior_credit": "Jacek Szymkowiak gave this example in the entry and again in Minimal admissible Hilbert cubes."
-      },
       "reading": {
         "en": {
           "statement": "For $H=\\{0,2,12,14,18,20,30,32\\}$, the least integer $m$ for which every element of $m+H$ is prime is $663569$.",
@@ -35,7 +23,43 @@
           "title": "最短三维可容许希尔伯特立方体的首个素数平移",
           "value": "确定首次成功的平移量，需要排除前面的整个区间。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is an offset, which excludes all negative shifts and zero. Every smaller natural shift is tested.",
+        "correspondence": {
+          "conclusion": "The indicated shift succeeds and all smaller shifts fail.",
+          "correspondence": "The finite set contains exactly the eight offsets. Simultaneous primality at the stated shift and failure of that same predicate below it encode leastness.",
+          "definitions": "Nonnegative shifts of the eight fixed offsets with simultaneous primality.",
+          "hypotheses": "Test integer shifts. The set contains $0$, so the shift itself must be a positive prime.",
+          "reviewer": "site-review-PP8LmFk9N6xgBYeThPJoyUgyFCYaOmWTC0LZiCV9C5U",
+          "scope": "Zero is an offset, which excludes all negative shifts and zero. Every smaller natural shift is tested.",
+          "source_statement": "For $H=\\{0,2,12,14,18,20,30,32\\}$, the least integer $m$ for which every element of $m+H$ is prime is $663569$."
+        },
+        "dependencies": "Finite sets, power sets, finite sums, primality and remainders.",
+        "domains": "Nonnegative shifts of the eight fixed offsets with simultaneous primality.",
+        "evidence": {
+          "audit_sha256": "d54b45d4e6c797c84e6a15456f4fe401e5de8083dcaf7c2ff37a0869191a76ac",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c93968a532d9b86aeded97a6e55803653884738ed62861cf507ba007c54a2698"
+        },
+        "nonvacuity": "The eight primes recorded in the example give the stated shift.",
+        "preparer": "site-publication-c27a110544943d4fb0c981f789f0d51bfe1d0727",
+        "reviewer": "site-review-PP8LmFk9N6xgBYeThPJoyUgyFCYaOmWTC0LZiCV9C5U",
+        "source_sha256": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e",
+        "target_digest": "e6cd5c2dcd54a7d9b0fd01810bc7a215347bca781372fe03a24ad3801058b12a"
+      },
+      "source": {
+        "authors": [
+          "Jacek Szymkowiak"
+        ],
+        "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, line ten, least prime translate in the three dimensional example.",
+        "path": "README.md",
+        "prior_credit": "Jacek Szymkowiak gave this example in the entry and again in Minimal admissible Hilbert cubes.",
+        "revision": "c27a110544943d4fb0c981f789f0d51bfe1d0727",
+        "sha256": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e"
+      },
+      "state": "ready",
+      "target_digest": "e6cd5c2dcd54a7d9b0fd01810bc7a215347bca781372fe03a24ad3801058b12a"
     }
   }
 }
