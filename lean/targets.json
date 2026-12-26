@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-032113-E4FE-SzymkowiakLeastPrimeCubeShift",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e6cd5c2dcd54a7d9b0fd01810bc7a215347bca781372fe03a24ad3801058b12a",
+      "source": {
+        "revision": "c27a110544943d4fb0c981f789f0d51bfe1d0727",
+        "path": "README.md",
+        "sha256": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e",
+        "authors": [
+          "Jacek Szymkowiak"
+        ],
+        "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, line ten, least prime translate in the three dimensional example.",
+        "prior_credit": "Jacek Szymkowiak gave this example in the entry and again in Minimal admissible Hilbert cubes."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $H=\\{0,2,12,14,18,20,30,32\\}$, the least integer $m$ for which every element of $m+H$ is prime is $663569$.",
+          "title": "First prime translate of the shortest admissible three dimensional Hilbert cube",
+          "value": "The first successful shift requires checking the entire preceding interval."
+        },
+        "zh": {
+          "statement": "设 $H=\\{0,2,12,14,18,20,30,32\\}$。使 $m+H$ 中的元素全为素数的最小整数 $m$ 是 $663569$。",
+          "title": "最短三维可容许希尔伯特立方体的首个素数平移",
+          "value": "确定首次成功的平移量，需要排除前面的整个区间。"
+        }
+      }
+    }
+  }
 }
