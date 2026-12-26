@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "{0, 2, 12, 14, 18, 20, 30, 32}",
+      "id": "offsets",
+      "lean_fragment": "{0, 2, 12, 14, 18, 20, 30, 32}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "m + H all prime",
+      "id": "prime",
+      "lean_fragment": "(m + h).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "m = 663569",
+      "id": "attain",
+      "lean_fragment": "octuplePrime 663569",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "smallest m",
+      "id": "least",
+      "lean_fragment": "∀ m : ℕ, m < 663569 → ¬ octuplePrime m",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c27a110544943d4fb0c981f789f0d51bfe1d0727",
+  "reading": {
+    "en": {
+      "contribution": "The first successful shift requires checking the entire preceding interval.",
+      "credit": "Jacek Szymkowiak gave this example in the entry and again in Minimal admissible Hilbert cubes.",
+      "motivation": "The shortest admissible pattern in three dimensions has only eight offsets. How far must it move to hit primes at all eight positions?",
+      "statement": "For $H=\\{0,2,12,14,18,20,30,32\\}$, the least integer $m$ for which every element of $m+H$ is prime is $663569$.",
+      "title": "First prime translate of the shortest admissible three dimensional Hilbert cube"
+    },
+    "zh": {
+      "contribution": "确定首次成功的平移量，需要排除前面的整个区间。",
+      "credit": "Jacek Szymkowiak 在原条目和随后关于最小可容许希尔伯特立方体的论文中都给出了这个例子。",
+      "motivation": "三维最短的可容许图案只有八个偏移量。要平移多远，八个落点才全是素数？",
+      "statement": "设 $H=\\{0,2,12,14,18,20,30,32\\}$。使 $m+H$ 中的元素全为素数的最小整数 $m$ 是 $663569$。",
+      "title": "最短三维可容许希尔伯特立方体的首个素数平移"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-032113-E4FE-SzymkowiakLeastPrimeCubeShift",
+  "review_scope": {
+    "boundary_cases": "Zero is an offset, which excludes all negative shifts and zero. Every smaller natural shift is tested.",
+    "correspondence": {
+      "conclusion": "The indicated shift succeeds and all smaller shifts fail.",
+      "correspondence": "The finite set contains exactly the eight offsets. Simultaneous primality at the stated shift and failure of that same predicate below it encode leastness.",
+      "definitions": "Nonnegative shifts of the eight fixed offsets with simultaneous primality.",
+      "hypotheses": "Test integer shifts. The set contains $0$, so the shift itself must be a positive prime.",
+      "reviewer": "site-review-PP8LmFk9N6xgBYeThPJoyUgyFCYaOmWTC0LZiCV9C5U",
+      "scope": "Zero is an offset, which excludes all negative shifts and zero. Every smaller natural shift is tested.",
+      "source_statement": "For $H=\\{0,2,12,14,18,20,30,32\\}$, the least integer $m$ for which every element of $m+H$ is prime is $663569$."
+    },
+    "dependencies": "Finite sets, power sets, finite sums, primality and remainders.",
+    "domains": "Nonnegative shifts of the eight fixed offsets with simultaneous primality.",
+    "nonvacuity": "The eight primes recorded in the example give the stated shift.",
+    "preparer": "site-publication-c27a110544943d4fb0c981f789f0d51bfe1d0727",
+    "reviewer": "site-review-PP8LmFk9N6xgBYeThPJoyUgyFCYaOmWTC0LZiCV9C5U",
+    "source_sha256": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e",
+    "target_digest": "e6cd5c2dcd54a7d9b0fd01810bc7a215347bca781372fe03a24ad3801058b12a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jacek Szymkowiak"
+    ],
+    "locator": "Jacek Szymkowiak, OEIS A398220, revision twenty one, line ten, least prime translate in the three dimensional example.",
+    "path": "README.md",
+    "prior_credit": "Jacek Szymkowiak gave this example in the entry and again in Minimal admissible Hilbert cubes.",
+    "revision": "c27a110544943d4fb0c981f789f0d51bfe1d0727",
+    "sha256": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e"
+  },
+  "source_digest": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e",
+  "sources": {
+    "README.md": {
+      "sha256": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Insert\nimport Mathlib.Data.Nat.Prime.Basic\n\ndef octuplePrime (m : ℕ) : Prop :=\n  ∀ h ∈ ({0, 2, 12, 14, 18, 20, 30, 32} : Finset ℕ), (m + h).Prime\n\ndef wishpool_target_prop : Prop :=\n  octuplePrime 663569 ∧ ∀ m : ℕ, m < 663569 → ¬ octuplePrime m\n",
+    "state": "preparing",
+    "target_digest": "e6cd5c2dcd54a7d9b0fd01810bc7a215347bca781372fe03a24ad3801058b12a"
+  },
+  "target_id": "proposition"
+}

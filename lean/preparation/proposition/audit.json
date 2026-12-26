@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The zero offset tests the shift itself and the largest offset is thirty-two.",
+      "clause": "offsets",
+      "conclusion": "Every offset must yield a prime under the same shift.",
+      "definitions": "The offsets form a finite set with no multiplicity or ordering dependence.",
+      "dependencies": "Finite set membership gives the precise domain of the pointwise primality condition.",
+      "hypotheses": "The fixed set is the subset-sum image of the three axes two, twelve and eighteen.",
+      "nonvacuity": "Summing all three axes produces thirty-two, and the empty subset produces zero.",
+      "quantifiers": "The all-primes test ranges over exactly the eight offsets of the stated cube.",
+      "scope_and_credit": "These eight offsets are listed verbatim in the three-dimensional example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero and one are excluded automatically when the zero offset is tested.",
+      "clause": "prime",
+      "conclusion": "All eight translated values, not just the endpoints, must pass primality.",
+      "definitions": "Natural primality applies to the sum of the shift and that offset.",
+      "dependencies": "The Lean natural-primality definition agrees with positive primality in the original question.",
+      "hypotheses": "An admissible integer shift with primality at zero is necessarily positive.",
+      "nonvacuity": "The reported shift itself is prime as the first value and its translate by thirty-two is prime.",
+      "quantifiers": "Every listed offset is universally checked under a single chosen shift.",
+      "scope_and_credit": "The same all-primes condition appears in the original worked example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The largest of its translated integers is 663601 and also passes the test.",
+      "clause": "attain",
+      "conclusion": "The optimum candidate actually yields eight primes.",
+      "definitions": "The literal candidate is the reported integer 663569.",
+      "dependencies": "The finite mask construction agrees with primality through all needed translated values.",
+      "hypotheses": "The eight numbers tested at this candidate are generated from the same fixed offset set.",
+      "nonvacuity": "Exact integer sieving and the independently checked Lean mask both confirm this shift.",
+      "quantifiers": "The positive claim uses a specific fixed shift rather than selecting a new shift per offset.",
+      "scope_and_credit": "The witness occurs in both the original example and the later paper's Example 4.3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The strict upper bound for exclusion leaves the candidate itself in the attainment clause.",
+      "clause": "least",
+      "conclusion": "The candidate is the least shift rather than just one valid translate.",
+      "definitions": "The negative condition is the negation of pointwise primality for the whole translated set.",
+      "dependencies": "The verified primality mask intersected at the eight offsets certifies emptiness below the candidate.",
+      "hypotheses": "Negative integer shifts are impossible because the set includes the zero offset.",
+      "nonvacuity": "Exact replay checks the entire interval before the candidate and finds no successful shift.",
+      "quantifiers": "Every natural shift strictly smaller than the reported value is excluded.",
+      "scope_and_credit": "The minimum claim is precisely the one in the original three-dimensional example.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c93968a532d9b86aeded97a6e55803653884738ed62861cf507ba007c54a2698",
+  "repository": "lean4human/L4H-20261226-032113-E4FE-SzymkowiakLeastPrimeCubeShift",
+  "reviewer_operation": "site-review-PP8LmFk9N6xgBYeThPJoyUgyFCYaOmWTC0LZiCV9C5U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit checks the entire proposition, with the same domain, witnesses, boundary cases and minimum scope in the fixed source, translations and Lean. An exact sieve and independent binary-mask computation found the first all-prime shift at 663569. A separate Lean kernel proof establishes that the bit at the candidate is set and all lower bits are zero. The zero offset excludes negative shifts. The eight resulting primes match both the fixed entry and Example 4.3.",
+  "source_digest": "7e913a35166297fc17227eeb3a176d7e146a60eefa9afbd3812a1370e377397e",
+  "target_id": "proposition"
+}
